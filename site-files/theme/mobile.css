@@ -1,0 +1,13 @@
+/* mobile.css
+ * Phone fixes. Kept apart from the holiday themes so it stays when a theme comes down.
+ */
+@media (max-width: 480px) {
+  /* Headings with long words that pushed the page sideways */
+  body.breakdance .bde-heading-14-101,
+  body.breakdance .bde-heading-31-155,
+  body.breakdance .bde-heading-31-166,
+  body.breakdance .bde-heading-768-172,
+  body.breakdance .bde-heading-971-213,
+  body.breakdance .bde-heading-971-216 { min-width: 0; max-width: 100%; font-size: min(32px, 8.5vw); overflow-wrap: break-word; }
+  body .tribe-events .tribe-events-calendar-latest-past { overflow-x: clip; }
+}
