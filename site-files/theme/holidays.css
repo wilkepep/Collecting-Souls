@@ -1,0 +1,176 @@
+/* holidays.css
+ * Colors and decorations for each holiday. Loads after collective-blue.css.
+ * Nothing here applies until holidays.js marks the page with today's holiday,
+ * so the site keeps its normal blue look the rest of the year.
+ */
+
+:root:root[data-holiday="new-year"] {
+  --blue-ink: #0b0d1c;
+  --blue-deep: #171a33;
+  --blue-line: #3d4270;
+  --blue-strong: #5b3fa8;
+  --blue-bright: #f2cc66;
+  --blue-pale: #f6f2fb;
+  --blue-strong-dark: #432d80;
+  --blue-panel: #252a52;
+  --blue-light: #fff0bd;
+  --blue-mid: #d9a93e;
+  --blue-field: #cfc3ec;
+  --page-light: #fcfbff;
+  --art-hue: 330deg;
+}
+:root:root[data-holiday="valentines"] {
+  --blue-ink: #2a0a1a;
+  --blue-deep: #43122b;
+  --blue-line: #7a2f52;
+  --blue-strong: #b8255f;
+  --blue-bright: #ff9dbb;
+  --blue-pale: #fff0f4;
+  --blue-strong-dark: #8e1947;
+  --blue-panel: #5c1a3c;
+  --blue-light: #ffd0de;
+  --blue-mid: #f27ba1;
+  --blue-field: #efbccd;
+  --page-light: #fffafb;
+  --art-hue: 265deg;
+}
+:root:root[data-holiday="st-patricks"] {
+  --blue-ink: #06210f;
+  --blue-deep: #0d351b;
+  --blue-line: #2a6a3f;
+  --blue-strong: #17753a;
+  --blue-bright: #7fd88f;
+  --blue-pale: #eefaf0;
+  --blue-strong-dark: #0f5728;
+  --blue-panel: #14502a;
+  --blue-light: #c0f2c6;
+  --blue-mid: #4fbf6a;
+  --blue-field: #b5dfbf;
+  --page-light: #f8fdf9;
+  --art-hue: 55deg;
+}
+:root:root[data-holiday="easter"] {
+  --blue-ink: #231a3d;
+  --blue-deep: #35295a;
+  --blue-line: #5d4d8f;
+  --blue-strong: #7a45b0;
+  --blue-bright: #d3b8ff;
+  --blue-pale: #f7f1ff;
+  --blue-strong-dark: #5d3289;
+  --blue-panel: #4a3a7a;
+  --blue-light: #e9dbff;
+  --blue-mid: #b795ee;
+  --blue-field: #dac8f3;
+  --page-light: #fdfbff;
+  --art-hue: 190deg;
+}
+:root:root[data-holiday="memorial-day"] {
+  --blue-ink: #0c1830;
+  --blue-deep: #15264a;
+  --blue-line: #34507f;
+  --blue-strong: #a82a37;
+  --blue-bright: #c5d4ea;
+  --blue-pale: #f1f5fb;
+  --blue-strong-dark: #811e29;
+  --blue-panel: #1f3764;
+  --blue-light: #e4ecf7;
+  --blue-mid: #9fb6d6;
+  --blue-field: #c3d0e4;
+  --page-light: #fafbfd;
+  --art-hue: 140deg;
+}
+:root:root[data-holiday="independence-day"] {
+  --blue-ink: #0a1636;
+  --blue-deep: #122454;
+  --blue-line: #35509b;
+  --blue-strong: #c0232f;
+  --blue-bright: #ffffff;
+  --blue-pale: #eff4ff;
+  --blue-strong-dark: #931a24;
+  --blue-panel: #1b3678;
+  --blue-light: #ffffff;
+  --blue-mid: #a9c2f5;
+  --blue-field: #bccdf0;
+  --page-light: #fafcff;
+  --art-hue: 142deg;
+}
+:root:root[data-holiday="labor-day"] {
+  --blue-ink: #101c2c;
+  --blue-deep: #1b2d45;
+  --blue-line: #3f5b7d;
+  --blue-strong: #a94a14;
+  --blue-bright: #ffb86b;
+  --blue-pale: #fff5ea;
+  --blue-strong-dark: #81370d;
+  --blue-panel: #284363;
+  --blue-light: #ffdcb0;
+  --blue-mid: #f0963c;
+  --blue-field: #ecd0b0;
+  --page-light: #fffcf8;
+  --art-hue: 320deg;
+}
+:root:root[data-holiday="halloween"] {
+  --blue-ink: #150b1f;
+  --blue-deep: #271438;
+  --blue-line: #54307a;
+  --blue-strong: #b34700;
+  --blue-bright: #ff9a3d;
+  --blue-pale: #fff3e8;
+  --blue-strong-dark: #8a3600;
+  --blue-panel: #3a1d54;
+  --blue-light: #ffc98f;
+  --blue-mid: #f27a14;
+  --blue-field: #eec9a6;
+  --page-light: #fffbf7;
+  --art-hue: 310deg;
+}
+:root:root[data-holiday="thanksgiving"] {
+  --blue-ink: #26140a;
+  --blue-deep: #3d2212;
+  --blue-line: #754a2c;
+  --blue-strong: #a3441a;
+  --blue-bright: #f0b255;
+  --blue-pale: #fdf4e7;
+  --blue-strong-dark: #7c3212;
+  --blue-panel: #55301a;
+  --blue-light: #fbdca2;
+  --blue-mid: #d98f35;
+  --blue-field: #e5cba6;
+  --page-light: #fffcf6;
+  --art-hue: 325deg;
+}
+:root:root[data-holiday="christmas"] {
+  --blue-ink: #0b2117;
+  --blue-deep: #12352a;
+  --blue-line: #2f6a4c;
+  --blue-strong: #b3202a;
+  --blue-bright: #f4c95d;
+  --blue-pale: #fbf1e1;
+  --blue-strong-dark: #8c151e;
+  --blue-panel: #1a4a34;
+  --blue-light: #ffe6a3;
+  --blue-mid: #e8a93a;
+  --blue-field: #e4c9a0;
+  --page-light: #fdfaf4;
+  --art-hue: 285deg;
+}
+
+/* ---------- Banner ---------- */
+:root:root[data-holiday] { --banner-height: 22px; }
+:root[data-holiday] body.breakdance { padding-top: var(--banner-height); }
+.holiday-banner { position: fixed; top: 0; left: 0; right: 0; z-index: 60; height: 22px; overflow: hidden; white-space: nowrap; text-align: center; font: 700 12px/22px Montserrat, sans-serif; letter-spacing: .16em; text-transform: uppercase; color: var(--blue-ink); background: linear-gradient(90deg, var(--blue-mid), var(--blue-light) 50%, var(--blue-mid)); pointer-events: none; }
+@media (max-width: 480px) { .holiday-banner { letter-spacing: .08em; } }
+
+/* ---------- Christmas string lights ---------- */
+.holiday-lights { position: fixed; top: 22px; left: 0; right: 0; z-index: 60; display: flex; justify-content: space-around; height: 20px; overflow: hidden; pointer-events: none; }
+.holiday-lights i { width: 7px; height: 11px; border-radius: 50% 50% 50% 50% / 40% 40% 60% 60%; background: var(--c); box-shadow: 0 0 8px 2px var(--c); animation: holiday-twinkle 2.4s ease-in-out infinite; }
+.holiday-lights i:nth-child(4n+1) { --c: #ff4d4d; }
+.holiday-lights i:nth-child(4n+2) { --c: #ffd25e; animation-delay: .6s; }
+.holiday-lights i:nth-child(4n+3) { --c: #49d17d; animation-delay: 1.2s; }
+.holiday-lights i:nth-child(4n) { --c: #6ec6ff; animation-delay: 1.8s; }
+@keyframes holiday-twinkle { 50% { opacity: .4; } }
+
+/* ---------- Falling decorations ---------- */
+.holiday-fall { position: fixed; inset: 0; z-index: 55; width: 100%; height: 100%; pointer-events: none; }
+@media (prefers-reduced-motion: reduce) { .holiday-lights i { animation: none; } }
+@media print { .holiday-banner, .holiday-lights, .holiday-fall { display: none; } }

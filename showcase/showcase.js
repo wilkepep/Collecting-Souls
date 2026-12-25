@@ -1,7 +1,7 @@
 (function () {
   'use strict';
   var M = window.MEMBERS;
-  var LIME = '#f4c95d';
+  var LIME = getComputedStyle(document.documentElement).getPropertyValue('--lime').trim() || '#63b8ff';
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   function $(s) { return document.querySelector(s); }
   function el(tag, cls, text) {

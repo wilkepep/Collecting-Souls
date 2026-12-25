@@ -2,6 +2,7 @@
  * Blue theme for The Collective. Every page loads this last, so it wins over the
  * original WordPress styles. Change the colors here and the whole site follows.
  * To go back to black and lime, empty this file.
+ * Holidays recolor the site by changing these same variables: see holidays.css.
  */
 
 :root:root {
@@ -11,13 +12,20 @@
   --blue-strong: #1d5fe0;   /* links and buttons on white */
   --blue-bright: #63b8ff;   /* headings and buttons on dark */
   --blue-pale: #eaf3ff;     /* light sections */
+  --blue-strong-dark: #174cb4; /* hover for links and buttons */
+  --blue-panel: #12306b;    /* top of dark panel gradients */
+  --blue-light: #8fd0ff;    /* start of bright bands */
+  --blue-mid: #4a9bff;      /* end of bright bands */
+  --blue-field: #b9d3f7;    /* form field borders */
+  --page-light: #f5f9ff;    /* page background behind light sections */
+  --art-hue: 142deg;        /* shifts the lime event artwork to the theme color */
   --radius: 16px;
 
   /* Original site variables, remapped */
   --bde-brand-primary-color: var(--blue-ink);
   --bde-brand-primary-color-hover: var(--blue-deep);
   --bde-headings-color: var(--blue-ink);
-  --bde-background-color: #f5f9ff;
+  --bde-background-color: var(--page-light);
   --bde-palette-black-ef32a63a-6999-4f71-9913-bb8f569cec87-1: var(--blue-ink);
   --bde-palette-color-1-45544055-e981-458d-9ca9-ab6caeb5f1c4: var(--blue-bright);
   --bde-palette-color-1-b4fea9dd-3baa-4ff3-a4d2-670eb7e8596b: var(--blue-strong);
@@ -27,20 +35,20 @@
   --tec-color-link-primary: var(--blue-strong);
   --tec-color-link-accent: var(--blue-strong);
   --tec-color-accent-primary: var(--blue-strong);
-  --tec-color-link-accent-hover: #174cb4;
-  --tec-color-accent-primary-hover: #174cb4;
-  --tec-color-accent-primary-active: #174cb4;
-  --tec-color-accent-primary-multiday: rgb(29 95 224 / 0.24);
-  --tec-color-accent-primary-multiday-hover: rgb(29 95 224 / 0.34);
-  --tec-color-accent-primary-background: rgb(29 95 224 / 0.07);
-  --tec-color-accent-primary-background-datepicker: rgb(29 95 224 / 0.07);
-  --tec-color-background-secondary-datepicker: rgb(29 95 224 / 0.35);
+  --tec-color-link-accent-hover: var(--blue-strong-dark);
+  --tec-color-accent-primary-hover: var(--blue-strong-dark);
+  --tec-color-accent-primary-active: var(--blue-strong-dark);
+  --tec-color-accent-primary-multiday: color-mix(in srgb, var(--blue-strong) 24%, transparent);
+  --tec-color-accent-primary-multiday-hover: color-mix(in srgb, var(--blue-strong) 34%, transparent);
+  --tec-color-accent-primary-background: color-mix(in srgb, var(--blue-strong) 7%, transparent);
+  --tec-color-accent-primary-background-datepicker: color-mix(in srgb, var(--blue-strong) 7%, transparent);
+  --tec-color-background-secondary-datepicker: color-mix(in srgb, var(--blue-strong) 35%, transparent);
   --tec-color-day-marker-current-month: var(--blue-strong);
-  --tec-color-day-marker-current-month-hover: #174cb4;
+  --tec-color-day-marker-current-month-hover: var(--blue-strong-dark);
   --tec-color-button-primary: var(--blue-strong);
-  --tec-color-button-primary-hover: #174cb4;
-  --tec-color-button-primary-active: #174cb4;
-  --tec-color-button-primary-background: rgb(29 95 224 / 0.07);
+  --tec-color-button-primary-hover: var(--blue-strong-dark);
+  --tec-color-button-primary-active: var(--blue-strong-dark);
+  --tec-color-button-primary-background: color-mix(in srgb, var(--blue-strong) 7%, transparent);
 }
 
 ::selection { background: var(--blue-bright); color: var(--blue-ink); }
@@ -50,10 +58,10 @@
 body .bde-section-39-100,
 body .bde-section-39-107 {
   background: var(--blue-ink);
-  border-bottom: 1px solid rgb(99 184 255 / 0.18);
+  border-bottom: 1px solid color-mix(in srgb, var(--blue-bright) 18%, transparent);
 }
 @media (min-width: 1120px) {
-  body .bde-section-39-100 { position: sticky; top: 0; z-index: 50; }
+  body .bde-section-39-100 { position: sticky; top: var(--banner-height, 0px); z-index: 50; }
   body .bde-section-39-100 .section-container { padding-top: 14px; padding-bottom: 14px; }
   body .bde-section-39-100 .bde-image2 { width: auto; height: 62px; }
 }
@@ -70,7 +78,7 @@ body .bde-section-344-102,
 body .bde-section-102-100,
 body .bde-section-1022-118 {
   background:
-    radial-gradient(900px 480px at 75% 0%, rgb(29 95 224 / 0.45), transparent 70%),
+    radial-gradient(900px 480px at 75% 0%, color-mix(in srgb, var(--blue-strong) 45%, transparent), transparent 70%),
     var(--blue-ink);
 }
 body [class*="bde-section-"][class*="-100"].bde-section-220-100,
@@ -83,7 +91,7 @@ body .bde-column-265-158, body .bde-column-265-207, body .bde-column-265-219,
 body .bde-column-31-169, body .bde-column-31-175, body .bde-column-31-180,
 body .bde-column-971-125, body .bde-column-971-130,
 body .bde-div-195-156, body .bde-div-195-161, body .bde-div-195-182, body .bde-div-195-188 {
-  background: linear-gradient(140deg, #12306b, var(--blue-deep) 60%);
+  background: linear-gradient(140deg, var(--blue-panel), var(--blue-deep) 60%);
 }
 body .bde-column-265-158, body .bde-column-265-207, body .bde-column-265-219,
 body .bde-column-31-169, body .bde-column-31-175, body .bde-column-31-180 {
@@ -103,7 +111,7 @@ body .bde-section-195-171,
 body .bde-section-272-109,
 body .bde-section-275-109,
 body .bde-section-275-114 {
-  background: linear-gradient(115deg, #8fd0ff, var(--blue-bright) 45%, #4a9bff);
+  background: linear-gradient(115deg, var(--blue-light), var(--blue-bright) 45%, var(--blue-mid));
 }
 
 /* ---------- Home ---------- */
@@ -112,7 +120,7 @@ body .bde-section-275-114 {
 }
 body .bde-div-27-113,
 body .bde-div-27-248 {
-  background: linear-gradient(140deg, #12306b, var(--blue-deep) 60%);
+  background: linear-gradient(140deg, var(--blue-panel), var(--blue-deep) 60%);
   border: 1px solid var(--blue-line);
   border-radius: 24px;
   box-shadow: 0 30px 70px -30px rgb(0 0 0 / 0.8);
@@ -130,12 +138,12 @@ body.breakdance .button-atom.button-atom--custom {
 }
 body.breakdance .button-atom.button-atom--custom:hover {
   transform: translateY(-2px);
-  box-shadow: 0 10px 24px -8px rgb(29 95 224 / 0.75);
+  box-shadow: 0 10px 24px -8px color-mix(in srgb, var(--blue-strong) 75%, transparent);
 }
 body .bde-button-27-116 .bde-button__button,
 body .bde-button-27-251 .bde-button__button {
   --bde-button-custom-background-color: var(--blue-bright);
-  --bde-button-custom-background-color-hover: #8fd0ff;
+  --bde-button-custom-background-color-hover: var(--blue-light);
   --bde-button-custom-border-color: transparent;
   --bde-button-custom-border-color-hover: transparent;
 }
@@ -153,7 +161,7 @@ body .bde-image-box:hover,
 body .bde-section-113-136 .bde-column:has(.bde-image):hover,
 body .ee-post:hover {
   transform: translateY(-4px);
-  box-shadow: 0 22px 44px -18px rgb(99 184 255 / 0.6);
+  box-shadow: 0 22px 44px -18px color-mix(in srgb, var(--blue-bright) 60%, transparent);
 }
 body .bde-section-113-136 .bde-rich-text a { color: var(--blue-strong); }
 
@@ -161,7 +169,7 @@ body .bde-section-113-136 .bde-rich-text a { color: var(--blue-strong); }
 body .bde-section-37-114 { border-radius: 0; }
 body.breakdance .bde-form-builder-37-119 .breakdance-form .breakdance-form-field__input {
   background-color: var(--blue-pale);
-  border: 1px solid #b9d3f7;
+  border: 1px solid var(--blue-field);
   border-radius: 10px;
 }
 body.breakdance .bde-form-builder-37-119 .breakdance-form .breakdance-form-field__input:focus {
@@ -169,7 +177,7 @@ body.breakdance .bde-form-builder-37-119 .breakdance-form .breakdance-form-field
   border-color: var(--blue-strong);
 }
 body .bde-section-37-122,
-body .bde-section-344-132 { background: linear-gradient(115deg, #8fd0ff, var(--blue-bright) 45%, #4a9bff); }
+body .bde-section-344-132 { background: linear-gradient(115deg, var(--blue-light), var(--blue-bright) 45%, var(--blue-mid)); }
 
 /* ---------- Events pages ---------- */
 body .tribe-common .tribe-common-c-btn,
@@ -178,14 +186,14 @@ body .tribe-events .tribe-events-c-search__button {
   color: #fff;
   border-radius: 999px;
 }
-body .tribe-common .tribe-common-c-btn:hover { background-color: #174cb4; color: #fff; }
+body .tribe-common .tribe-common-c-btn:hover { background-color: var(--blue-strong-dark); color: #fff; }
 body .tribe-events-event-image img,
 body .tribe-events-calendar-list__event-featured-image { border-radius: var(--radius); }
 
 /* About page numbers */
 body .bde-div-29-133,
 body .bde-div-29-135,
-body .bde-div-29-137 { background: linear-gradient(150deg, #8fd0ff, #4a9bff); }
+body .bde-div-29-137 { background: linear-gradient(150deg, var(--blue-light), var(--blue-mid)); }
 
 /* Text that would be too faint: light blue on white, and the board intro,
    which was black on black on the original site */
@@ -196,10 +204,10 @@ body .bde-text-135-103 { color: #fff; }
 
 /* Event graphics are lime artwork; shift them to match. Photos are left alone. */
 img[src*="uploads/2025/07/small-group-"],
-img[src*="PHOTO-COMING-SOON"] { filter: hue-rotate(142deg) saturate(1.2); }
+img[src*="PHOTO-COMING-SOON"] { filter: hue-rotate(var(--art-hue)) saturate(1.2); }
 img[src*="Member-Social"],
 img[src*="member-social"],
-img[src*="HOUSE-ON-GARLING"] { filter: hue-rotate(150deg) saturate(0.75) brightness(0.92); }
+img[src*="HOUSE-ON-GARLING"] { filter: hue-rotate(var(--art-hue)) saturate(0.75) brightness(0.92); }
 
 @media (prefers-reduced-motion: reduce) {
   body.breakdance .button-atom.button-atom--custom,
