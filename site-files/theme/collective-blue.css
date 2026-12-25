@@ -207,3 +207,35 @@ img[src*="HOUSE-ON-GARLING"] { filter: hue-rotate(150deg) saturate(0.75) brightn
   body .ee-post,
   body .bde-column { transition: none !important; }
 }
+
+/* Member cards: business logo in a fixed slot beside each link */
+body .bde-section-113-136 .bde-rich-text ul.member-links { list-style: none; margin-left: 0; padding-left: 0; }
+body .bde-section-113-136 .bde-rich-text ul.member-links li {
+  position: relative;
+  margin: 0 0 6px;
+  padding: 11px 0 11px 94px;
+}
+body .bde-section-113-136 .bde-rich-text img.member-logo {
+  position: absolute;
+  left: 0;
+  top: 50%;
+  width: 82px;
+  height: 42px;
+  margin: 0;
+  object-fit: contain;
+  border-radius: 6px;
+  transform: translateY(-50%);
+}
+body .bde-section-113-136 .bde-div:has(ul.member-links) { padding-top: 18px; padding-bottom: 18px; }
+/* No logo yet: a plain dot holds the slot */
+body .bde-section-113-136 .bde-rich-text ul.member-links li:not(:has(img))::before {
+  content: "";
+  position: absolute;
+  left: 38px;
+  top: 50%;
+  width: 6px;
+  height: 6px;
+  margin-top: -3px;
+  border-radius: 50%;
+  background: currentColor;
+}
