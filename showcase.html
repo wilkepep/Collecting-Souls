@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Collective · For the Bold</title>
+<link rel="stylesheet" href="site-files/fonts.googleapis.com/css2-15cd01a3f0.css">
+<link rel="stylesheet" href="showcase/showcase.css">
+</head>
+<body>
+<header>
+  <a href="index.html"><img src="showcase/logo.png" alt="The Collective"></a>
+  <nav>
+    <a href="#constellation" class="wide">Members</a>
+    <a href="#help">Who can help me?</a>
+    <a href="index.html">Original site</a>
+  </nav>
+</header>
+
+<section id="hero">
+  <div id="stage">
+    <canvas id="light" aria-hidden="true"></canvas>
+    <h1 class="sr">For the Bold</h1>
+    <div id="hero-sub">
+      <p>Created by entrepreneurs for entrepreneurs. A place you come to remember why you started in the first place.</p>
+      <button type="button" class="btn" id="play">▶ Play it</button>
+    </div>
+    <div id="hero-after">
+      <h2>This is the bold.</h2>
+      <p><span id="count-members"></span> members · <span id="count-biz"></span> ventures</p>
+    </div>
+    <div id="faces"></div>
+  </div>
+</section>
+
+<section class="block" id="constellation">
+  <h2>One Collective.</h2>
+  <p class="lede">Every face is a member. Every light is something they built. Tap one.</p>
+  <div id="sky"><canvas id="sky-lines" aria-hidden="true"></canvas></div>
+</section>
+<aside id="member-panel" aria-live="polite"></aside>
+
+<section class="block" id="help">
+  <h2>Who can help me?</h2>
+  <p class="lede">Say what you need. The room answers.</p>
+  <form id="ask" autocomplete="off">
+    <label for="need" class="sr">What do you need?</label>
+    <input id="need" placeholder="I need…">
+    <button type="submit">Ask</button>
+  </form>
+  <div id="chips"></div>
+  <div id="results" aria-live="polite"></div>
+</section>
+
+<div class="finale">
+  <h2>You don’t have to carry it all alone.</h2>
+  <p>New members join quarterly, by invitation or application.</p>
+  <a class="btn" href="interest-form.html">Take me to the interest form</a>
+</div>
+<footer>A demo page by Ryan Wilke, built on The Collective’s own content. © 2026 The Collective.</footer>
+
+<script src="showcase/data.js"></script>
+<script src="showcase/showcase.js"></script>
+</body>
+</html>
