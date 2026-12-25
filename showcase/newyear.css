@@ -1,0 +1,12 @@
+/* newyear.css: New Year colors for the showcase page. Loads after showcase.css. */
+:root { --lime: #f2cc66; --ink: #0b0d1c; --card: #171a33; }
+header { background: linear-gradient(#0b0d1c 30%, transparent); }
+#stage { background: radial-gradient(ellipse at 50% 45%, #252a52, #0b0d1c 70%); }
+.face { box-shadow: 0 0 22px rgba(242, 204, 102, .35); }
+.initials { background: #252a52; }
+.star { background: #f2cc66; box-shadow: 0 0 10px 2px rgba(242, 204, 102, .6); }
+.star span { background: #0b0d1cdd; border-color: #f2cc6666; }
+#member-panel { background: #171a33; }
+#member-panel li { border-top-color: #3d4270; }
+.btn, #ask button { background: #5b3fa8; color: #fff; }
+header { top: 22px; }
